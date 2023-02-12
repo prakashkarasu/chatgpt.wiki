@@ -1,0 +1,10 @@
+Welcome to the chatgpt wiki!
+
+
+* "DevOps Concepts":https://medium.com/@PrakashTKArasu/learning-devops-concepts-from-chatgpt-part-01-2b75afeeb1ef
+* Introduction to Agile Development
+* Configuration Management
+* Agile Development from the Developer’s Perspective
+* Scrum Framework
+* Introduction to Cloud Native Fundamentals
+* Cloud Native Application Architecture
