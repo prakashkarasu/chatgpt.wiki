@@ -4,7 +4,7 @@ Welcome to the chatgpt wiki!
 * "DevOps Concepts":https://medium.com/@PrakashTKArasu/learning-devops-concepts-from-chatgpt-part-01-2b75afeeb1ef
 * "Introduction to Agile Development":https://medium.com/@PrakashTKArasu/learning-devops-concepts-from-chatgpt-part-02-75ceb9305bce
 * "Configuration Management":https://medium.com/@PrakashTKArasu/learning-devops-concepts-from-chatgpt-part-03-b4674d460839
-* "https://medium.com/@PrakashTKArasu/learning-devops-concepts-from-chatgpt-part-03-b4674d460839":https://medium.com/@PrakashTKArasu/learning-devops-concepts-from-chatgpt-part-04-1028a23a8d56
+* "Agile Development from the Developer’s Perspective":https://medium.com/@PrakashTKArasu/learning-devops-concepts-from-chatgpt-part-04-1028a23a8d56
 * "Scrum Framework":https://medium.com/@PrakashTKArasu/learning-devops-concepts-from-chatgpt-part-07-92140b63a410
 * "Introduction to Cloud Native Fundamentals":https://medium.com/@PrakashTKArasu/learning-devops-concepts-from-chatgpt-part-05-3816bb4da160
 * "Cloud Native Application Architecture":https://medium.com/@PrakashTKArasu/learning-devops-concepts-from-chatgpt-part-06-f05acf2b8ea7
